@@ -1,0 +1,32 @@
+# Unity 自己会重新生成的
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.pdb
+.vs/
+.idea/
+
+# 打包出来的游戏，放在 Releases 里
+/[Bb]uild/
+/[Bb]uilds/
+*.zip
+
+# 改动前的备份
+/备份-*/
+/旧版备份-*/
+
+# 不该上传的
+.env
+*.keystore
+*.log
+.DS_Store
+Thumbs.db
